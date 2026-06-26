@@ -1,0 +1,44 @@
+{
+  "total_peak_rows": 72,
+  "rows_needing_review": 12,
+  "groups": [
+    {
+      "condition": "standard",
+      "channel": "Cz",
+      "n_subjects": 18,
+      "median_peak_time_ms": 256.0,
+      "median_abs_peak_voltage_uv": 5.471,
+      "review_count": 3
+    },
+    {
+      "condition": "standard",
+      "channel": "Pz",
+      "n_subjects": 18,
+      "median_peak_time_ms": 274.0,
+      "median_abs_peak_voltage_uv": 6.44,
+      "review_count": 2
+    },
+    {
+      "condition": "target",
+      "channel": "Cz",
+      "n_subjects": 18,
+      "median_peak_time_ms": 336.0,
+      "median_abs_peak_voltage_uv": 9.068,
+      "review_count": 3
+    },
+    {
+      "condition": "target",
+      "channel": "Pz",
+      "n_subjects": 18,
+      "median_peak_time_ms": 340.0,
+      "median_abs_peak_voltage_uv": 9.986,
+      "review_count": 4
+    }
+  ],
+  "input": "outputs\\simulated_erp.csv",
+  "latency_window_ms": [
+    250.0,
+    500.0
+  ],
+  "peak_polarity": "positive"
+}
